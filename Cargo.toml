@@ -1,0 +1,19 @@
+[package]
+name = "org-merge"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "A git merge driver for Org mode files that merges entry by entry and never leaves conflict markers"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/johnlepikhin/org-merge"
+readme = "README.md"
+keywords = ["org-mode", "git", "merge-driver", "orgzly", "emacs"]
+categories = ["command-line-utilities", "text-processing"]
+exclude = ["/fixtures", "/.github"]
+
+[dependencies]
+
+[profile.release]
+lto = true
+strip = true
+codegen-units = 1
